@@ -1,0 +1,31 @@
+# AEGIS dependencies — all free tier, no paid services.
+# Deliberately unpinned for the build window. Balaji runs
+# `pip freeze > requirements.lock.txt` after GATE 1 so all four
+# machines can be forced onto identical versions if anything drifts.
+
+# --- citizen channel ---
+python-telegram-bot        # long-polling ingest: text, voice, photo, GPS
+
+# --- models ---
+google-genai               # Gemini free tier (vision + planning)
+                           # if imports fail on your machine, swap to:
+                           #   pip install google-generativeai
+groq                       # Whisper STT + fast bulk classification
+ollama                     # local fallback when a provider rate-limits
+
+# --- reasoning core ---
+scikit-learn               # DBSCAN geo-clustering
+numpy
+pandas
+
+# --- tools ---
+requests                   # Overpass, Nominatim, Open-Meteo
+APScheduler                # background re-plan loop
+
+# --- interface ---
+streamlit                  # commander console
+folium                     # incident map
+streamlit-folium           # folium bridge for streamlit
+
+# --- runtime ---
+python-dotenv              # loads .env

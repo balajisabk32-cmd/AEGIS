@@ -1,0 +1,42 @@
+# --- secrets: never commit these ---
+.env
+*.key
+*.pem
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- local data ---
+*.db
+*.sqlite
+*.sqlite3
+aegis.db
+
+# --- tooling ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- editors / os ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- streamlit ---
+.streamlit/secrets.toml
+
+# --- scratch ---
+scratch/
+tmp/
+*.log
+
+# NOTE: data/shelters.json IS committed on purpose — it is the pre-fetched
+# OpenStreetMap extract the demo depends on. Do not add it here.
